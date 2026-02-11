@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Obsidian (optional - remove if using Obsidian)
+# .obsidian/
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# Sensitive data - add patterns for files you don't want in git
+# data/customers-pii.csv
+# .env
